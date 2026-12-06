@@ -26,6 +26,7 @@ Step 1:
 Step 2: Create the Base Sketch
 
  1.Click on Create Sketch and select the XY Plane.
+ 
  <img width="402" height="333" alt="Screenshot 2026-11-16 100237" src="https://github.com/user-attachments/assets/d4389db3-4f0e-45c7-98c0-46630872ca9d" />
 
 
@@ -58,7 +59,7 @@ Step 3: Draw the Base Holes
 
 3.Keep the holes at the required positions as shown in the drawing.
 
-<img width="741" height="486" alt="Screenshot 2026-11-22 100414" src="https://github.com/user-attachments/assets/ed156dc9-5447-4355-823d-8229f871369e" />
+<img width="832" height="477" alt="Screenshot 2026-11-22 100048" src="https://github.com/user-attachments/assets/958b19b7-b4d3-4014-84cf-3f669196a1ac" />
 
 
 
